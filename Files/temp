@@ -1,10 +1,2 @@
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@94.177.131.113:443?encryption=none&security=tls&sni=kuruish.org&type=tcp&headerType=none&host=kuruish.org#%F0%9F%94%92%20VL-TCP-TLS%20%F0%9F%87%AF%F0%9F%87%B5%20JP-94.177.131.113%3A443
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.204:443?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-149.22.87.204%3A443
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.241:443?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-149.22.87.241%3A443
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@149.22.87.240:443?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-149.22.87.240%3A443
-ss://YWVzLTEyOC1nY206QndscWg3R2NGQg@168.138.205.100:53758?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-168.138.205.100%3A53758
-vless://39303679-4e68-4233-8def-8f4f9e48d611@103.201.130.126:443?encryption=none&security=tls&sni=tt-9nz.pages.dev&fp=chrome&type=ws&host=tt-9nz.pages.dev&path=%2Fitem%2Ffavourites#%F0%9F%94%92%20VL-WS-TLS%20%F0%9F%87%AF%F0%9F%87%B5%20JP-103.201.130.126%3A443
-ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:443?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-84.247.155.196%3A443
-vless://814bd064-544d-4255-a070-5705c03f6da9@103.75.118.228:11452?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&sid=48050fab&type=tcp&headerType=none#%F0%9F%94%92%20VL-RAW-RLT%20%F0%9F%87%AF%F0%9F%87%B5%20JP-103.75.118.228%3A11452
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%B8%F0%9F%87%AC%20SG-149.88.107.47%3A19999
-ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg@84.247.155.196:80?#%F0%9F%94%92%20SS-TCP-NA%20%F0%9F%87%AF%F0%9F%87%B5%20JP-84.247.155.196%3A80
+vless://4d90da03-b427-47fa-95af-fdae591059d9@fearfully-tilt.cdn-content.com:443?encryption=none&security=tls&sni=fearfully-tilt.cdn-content.com&fp=chrome&type=ws&host=fearfully-tilt.cdn-content.com&path=%2Fws#Kansas%20City%20via%20CDN%201
+vless://4d90da03-b427-47fa-95af-fdae591059d9@wryly-messiest.video-streams.org:443?encryption=none&security=tls&sni=wryly-messiest.video-streams.org&fp=chrome&type=ws&host=wryly-messiest.video-streams.org&path=%2Fws#Kansas%20City%20via%20CDN%202
